@@ -1,2 +1,1 @@
-# My-leaning-skill-
-Leaning skill
+trying to coding 
